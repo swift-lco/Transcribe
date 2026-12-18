@@ -1,3 +1,10 @@
 import Executable;
 
-let package: Package = .{};
+let package: Package = .{
+    .sign = .{
+        .identity = .apple_development,
+        .identifier = "com.leviouwendijk.transcribe",
+        .missing = .ad_hoc,
+    },
+    .deploy = .{ .products = ["transcribe"] },
+};

@@ -11,6 +11,7 @@ enum TranscribeCLI: ArgumentCommand {
 
     static let children: [ArgumentCommandType] = [
         Analyze.self,
+        Text.self,
     ]
 
     static func main() async {
@@ -36,6 +37,21 @@ enum TranscribeCLI: ArgumentCommand {
 }
 
 extension TranscribeCLI {
+    enum Text: ParsedArgumentCommand {
+        typealias Options = TranscribeTextOptions
+
+        static let name = "text"
+
+        static func run(
+            _ options: TranscribeTextOptions,
+            invocation: ParsedInvocation
+        ) async throws {
+            try await TranscribeTextRunner.run(
+                options
+            )
+        }
+    }
+
     static func renderTiming(
         _ timing: AppleSpeechAnalysisTiming
     ) {
