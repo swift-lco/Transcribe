@@ -7,4 +7,8 @@ let package: Package = .{
         .missing = .ad_hoc,
     },
     .deploy = .{ .products = ["transcribe"] },
+    .distribute = .{
+        .products = ["transcribe"],
+        .summary = "Transcribe audio and video on this Mac, on-device, with speaker turns",
+    },
 };
