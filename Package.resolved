@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-lco/Arguments.git",
       "state" : {
         "branch" : "master",
-        "revision" : "68b5d160da9786438294de7773b401a669aa62b8"
+        "revision" : "c74171d8f35753a934be7872f6f55698fb0e28ab"
       }
     },
     {
@@ -34,7 +34,7 @@
       "location" : "https://github.com/swift-lco/Clipboard",
       "state" : {
         "branch" : "master",
-        "revision" : "485cc3201b3b34e6b1a57937b04064e291a45a14"
+        "revision" : "14708af3f0f8847ed288862404965ab236a77d24"
       }
     },
     {
@@ -115,7 +115,7 @@
       "location" : "https://github.com/swift-lco/IO.git",
       "state" : {
         "branch" : "master",
-        "revision" : "f4f50c9f097e0600a903ef0364c9d598a413edeb"
+        "revision" : "54961c7011a97145a881593a657600772fe35307"
       }
     },
     {
@@ -160,7 +160,7 @@
       "location" : "https://github.com/swift-lco/Media.git",
       "state" : {
         "branch" : "master",
-        "revision" : "4247fb09b1ce69d6b22bd0ffa7306f3f76df21c3"
+        "revision" : "ee162db62d77281fe53c222c940a5bcf1c049945"
       }
     },
     {
@@ -196,7 +196,7 @@
       "location" : "https://github.com/swift-lco/Primitives.git",
       "state" : {
         "branch" : "master",
-        "revision" : "fd742bc75a0d535f9f0de3c320a7df47f1153af5"
+        "revision" : "f0671780973467b9640bafacbba6aea3d8bc7dfa"
       }
     },
     {
@@ -286,7 +286,7 @@
       "location" : "https://github.com/swift-lco/Terminal.git",
       "state" : {
         "branch" : "master",
-        "revision" : "70ab15bb1a0dc514c9a81749b0f56837a11b0109"
+        "revision" : "e1ce6945a2b1e9fd997bcc044696d8cb80e1fdd4"
       }
     },
     {
