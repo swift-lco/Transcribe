@@ -3,8 +3,8 @@ import MediaCore
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var sessionAcousticFlow: TestFlow {
-        TestFlow(
+    static var sessionAcousticFlow: Test {
+        Test(
             "session-acoustic-analysis",
             tags: [
                 "diarization",

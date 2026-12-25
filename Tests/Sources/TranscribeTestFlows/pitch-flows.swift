@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var pitchInferenceFlow: TestFlow {
-        TestFlow(
+    static var pitchInferenceFlow: Test {
+        Test(
             "pitch-inference",
             tags: [
                 "diarization",

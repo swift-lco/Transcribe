@@ -3,8 +3,8 @@ import MediaCore
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var speakerEmbeddingFlow: TestFlow {
-        TestFlow(
+    static var speakerEmbeddingFlow: Test {
+        Test(
             "speaker-embedding-semantics",
             tags: [
                 "clustering",

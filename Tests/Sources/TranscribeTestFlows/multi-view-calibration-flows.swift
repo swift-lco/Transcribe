@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var multiViewCalibrationFlow: TestFlow {
-        TestFlow(
+    static var multiViewCalibrationFlow: Test {
+        Test(
             "multi-view-calibration",
             tags: [
                 "diarization",

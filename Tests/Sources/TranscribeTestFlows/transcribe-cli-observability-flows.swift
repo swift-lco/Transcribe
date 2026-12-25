@@ -4,8 +4,8 @@ import MediaCore
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var transcribeCLIObservabilityFlow: TestFlow {
-        TestFlow(
+    static var transcribeCLIObservabilityFlow: Test {
+        Test(
             "transcribe-cli-observability",
             tags: [
                 "ablation",

@@ -5,8 +5,8 @@ import TestFlows
 import Transcribe
 
 extension TranscribeFlowSuite {
-    static var retainedInferenceProvenanceFlow: TestFlow {
-        TestFlow(
+    static var retainedInferenceProvenanceFlow: Test {
+        Test(
             "retained-inference-provenance",
             tags: [
                 "diarization",

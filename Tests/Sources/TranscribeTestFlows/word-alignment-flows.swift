@@ -10,8 +10,8 @@ import Transcribe
 @_spi(Testing) import TranscribeApple
 
 extension TranscribeFlowSuite {
-    static var wordAlignmentFlow: TestFlow {
-        TestFlow(
+    static var wordAlignmentFlow: Test {
+        Test(
             "speech-word-alignment",
             tags: [
                 "transcription",

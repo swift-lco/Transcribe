@@ -3,8 +3,8 @@ import MediaCore
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var speakerTemporalCoherenceFlow: TestFlow {
-        TestFlow(
+    static var speakerTemporalCoherenceFlow: Test {
+        Test(
             "speaker-temporal-coherence",
             tags: [
                 "clustering",

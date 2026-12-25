@@ -8,8 +8,8 @@ import TestFlows
 import Transcribe
 
 extension TranscribeFlowSuite {
-    static var speechAnalysisContextFlow: TestFlow {
-        TestFlow(
+    static var speechAnalysisContextFlow: Test {
+        Test(
             "speech-analysis-context",
             tags: [
                 "context",

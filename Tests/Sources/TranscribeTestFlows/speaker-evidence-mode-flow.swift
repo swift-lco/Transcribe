@@ -4,8 +4,8 @@ import TestFlows
 import TranscribeApple
 
 extension TranscribeFlowSuite {
-    static var speakerEvidenceModeFlow: TestFlow {
-        TestFlow("speaker-evidence-mode", tags: ["speech", "diarization", "model", "acoustic"]) {
+    static var speakerEvidenceModeFlow: Test {
+        Test("speaker-evidence-mode", tags: ["speech", "diarization", "model", "acoustic"]) {
             Step("unknown speaker count is the default; mode is explicit") {
                 let configuration = DiarizationConfiguration()
                 try Expect.equal(configuration.expectedSpeakerCount, Optional<Int>.none, "evidence.unknown-speaker-count")

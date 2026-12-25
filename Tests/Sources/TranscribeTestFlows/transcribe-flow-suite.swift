@@ -1,9 +1,7 @@
 import TestFlows
 
-enum TranscribeFlowSuite: TestFlowRegistry {
-    static let title = "Transcribe"
-
-    static let flows: [TestFlow] = [
+enum TranscribeFlowSuite {
+    static let suite = TestSuite("transcribe", title: "Transcribe", tests: [
         transcriptionFlow,
         acousticObservationFlow,
         acousticActivityFlow,
@@ -38,5 +36,5 @@ enum TranscribeFlowSuite: TestFlowRegistry {
         wordAlignmentFlow,
         appleContractFlow,
         speakerEvidenceModeFlow,
-    ]
+    ])
 }

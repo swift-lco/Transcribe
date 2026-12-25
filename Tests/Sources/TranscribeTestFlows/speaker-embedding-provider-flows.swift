@@ -3,8 +3,8 @@ import MediaCore
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var speakerEmbeddingProviderFlow: TestFlow {
-        TestFlow(
+    static var speakerEmbeddingProviderFlow: Test {
+        Test(
             "speaker-embedding-provider",
             tags: [
                 "diarization",

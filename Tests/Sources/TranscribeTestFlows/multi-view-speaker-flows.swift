@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var multiViewSpeakerFlow: TestFlow {
-        TestFlow(
+    static var multiViewSpeakerFlow: Test {
+        Test(
             "multi-view-speaker-profile",
             tags: [
                 "diarization",

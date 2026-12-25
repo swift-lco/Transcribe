@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var speakerObservationFlow: TestFlow {
-        TestFlow(
+    static var speakerObservationFlow: Test {
+        Test(
             "speaker-observations",
             tags: [
                 "diarization",
@@ -46,8 +46,8 @@ extension TranscribeFlowSuite {
         }
     }
 
-    static var sessionClusteringFlow: TestFlow {
-        TestFlow(
+    static var sessionClusteringFlow: Test {
+        Test(
             "session-speaker-clustering",
             tags: [
                 "diarization",

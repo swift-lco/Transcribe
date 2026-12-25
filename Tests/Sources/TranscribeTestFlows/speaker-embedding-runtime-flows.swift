@@ -3,8 +3,8 @@ import TestFlows
 @_spi(Testing) import TranscribeApple
 
 extension TranscribeFlowSuite {
-    static var speakerEmbeddingRuntimeFlow: TestFlow {
-        TestFlow(
+    static var speakerEmbeddingRuntimeFlow: Test {
+        Test(
             "speaker-embedding-runtime",
             tags: [
                 "embedding",

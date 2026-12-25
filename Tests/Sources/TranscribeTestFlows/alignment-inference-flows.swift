@@ -4,8 +4,8 @@ import TestFlows
 import Transcribe
 
 extension TranscribeFlowSuite {
-    static var alignmentInferenceFlow: TestFlow {
-        TestFlow(
+    static var alignmentInferenceFlow: Test {
+        Test(
             "speech-alignment-inference",
             tags: [
                 "transcription",

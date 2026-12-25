@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var acousticObservationFlow: TestFlow {
-        TestFlow(
+    static var acousticObservationFlow: Test {
+        Test(
             "acoustic-observations",
             tags: [
                 "diarization",
@@ -59,8 +59,8 @@ extension TranscribeFlowSuite {
         }
     }
 
-    static var acousticActivityFlow: TestFlow {
-        TestFlow(
+    static var acousticActivityFlow: Test {
+        Test(
             "acoustic-activity",
             tags: [
                 "diarization",

@@ -6,8 +6,8 @@ import Transcribe
 import TranscribeApple
 
 extension TranscribeFlowSuite {
-    static var transcriptionFlow: TestFlow {
-        TestFlow(
+    static var transcriptionFlow: Test {
+        Test(
             "transcription-semantics",
             tags: [
                 "transcription",
@@ -36,8 +36,8 @@ extension TranscribeFlowSuite {
         }
     }
 
-    static var diarizationFlow: TestFlow {
-        TestFlow(
+    static var diarizationFlow: Test {
+        Test(
             "diarization-semantics",
             tags: [
                 "diarization",
@@ -84,8 +84,8 @@ extension TranscribeFlowSuite {
         }
     }
 
-    static var alignmentFlow: TestFlow {
-        TestFlow(
+    static var alignmentFlow: Test {
+        Test(
             "speech-alignment",
             tags: [
                 "transcription",
@@ -182,8 +182,8 @@ extension TranscribeFlowSuite {
         }
     }
 
-    static var appleContractFlow: TestFlow {
-        TestFlow(
+    static var appleContractFlow: Test {
+        Test(
             "apple-provider-contract",
             tags: [
                 "apple",

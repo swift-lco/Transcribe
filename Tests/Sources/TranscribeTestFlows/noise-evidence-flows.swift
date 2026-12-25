@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var noiseEvidenceFlow: TestFlow {
-        TestFlow(
+    static var noiseEvidenceFlow: Test {
+        Test(
             "acoustic-noise-evidence",
             tags: [
                 "acoustic",

@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var acousticTraceExportFlow: TestFlow {
-        TestFlow(
+    static var acousticTraceExportFlow: Test {
+        Test(
             "acoustic-trace-export",
             tags: [
                 "diarization",

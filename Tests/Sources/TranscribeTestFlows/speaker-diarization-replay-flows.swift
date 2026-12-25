@@ -3,8 +3,8 @@ import MediaCore
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var speakerDiarizationReplayFlow: TestFlow {
-        TestFlow(
+    static var speakerDiarizationReplayFlow: Test {
+        Test(
             "speaker-diarization-replay",
             tags: [
                 "ablation",

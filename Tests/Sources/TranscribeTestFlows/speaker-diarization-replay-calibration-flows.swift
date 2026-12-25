@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var speakerDiarizationReplayCalibrationFlow: TestFlow {
-        TestFlow(
+    static var speakerDiarizationReplayCalibrationFlow: Test {
+        Test(
             "speaker-diarization-replay-calibration",
             tags: [
                 "calibration",

@@ -8,8 +8,8 @@ import TestFlows
 import Transcribe
 
 extension TranscribeFlowSuite {
-    static var fluidAudioDiarizationBackendFlow: TestFlow {
-        TestFlow(
+    static var fluidAudioDiarizationBackendFlow: Test {
+        Test(
             "fluid-audio-diarization-backend",
             tags: [
                 "diarization",

@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var speakerReliabilityFlow: TestFlow {
-        TestFlow(
+    static var speakerReliabilityFlow: Test {
+        Test(
             "speaker-evidence-reliability",
             tags: [
                 "clustering",

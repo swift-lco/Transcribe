@@ -5,8 +5,8 @@ import MediaCore
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var fluidAudioEmbeddingProviderFlow: TestFlow {
-        TestFlow(
+    static var fluidAudioEmbeddingProviderFlow: Test {
+        Test(
             "fluid-audio-embedding-provider",
             tags: [
                 "diarization",

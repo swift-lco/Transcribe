@@ -2,8 +2,8 @@ import Diarization
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var acousticPerformanceFlow: TestFlow {
-        TestFlow(
+    static var acousticPerformanceFlow: Test {
+        Test(
             "acoustic-performance-invariants",
             tags: [
                 "diarization",

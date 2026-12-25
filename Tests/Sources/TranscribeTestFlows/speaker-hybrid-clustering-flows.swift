@@ -3,8 +3,8 @@ import MediaCore
 import TestFlows
 
 extension TranscribeFlowSuite {
-    static var speakerHybridClusteringFlow: TestFlow {
-        TestFlow(
+    static var speakerHybridClusteringFlow: Test {
+        Test(
             "speaker-hybrid-clustering",
             tags: [
                 "acoustic",
